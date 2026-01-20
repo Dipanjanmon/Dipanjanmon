@@ -75,7 +75,7 @@ Focused on building **scalable, maintainable, and production-ready systems**.
 
 ## 📊 Competitive Programming
 
-- **LeetCode:** https://leetcode.com/USERNAME  
+- **LeetCode:** https://leetcode.com/u/dipanjanmondal09/
 - **GeeksforGeeks:** https://auth.geeksforgeeks.org/user/USERNAME  
 - **CodeChef:** https://www.codechef.com/users/USERNAME  
 
@@ -104,7 +104,7 @@ Focused on building **scalable, maintainable, and production-ready systems**.
 - 🧠 Open-source collaboration
 
 📫 **GitHub:** https://github.com/Dipanjanmon  
-📌 **LinkedIn:** *(Add when ready)*
+📌 **LinkedIn:** https://www.linkedin.com/in/dipanjanmondal09
 
 ---
 
