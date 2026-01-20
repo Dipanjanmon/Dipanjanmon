@@ -1,36 +1,38 @@
-# 👋 Dipanjan Mondal  
-🚀 Software Engineer in the Making | Java • Backend • AI • System Design  
+<h1 align="center">Hi 👋, I'm Dipanjan Mondal</h1>
+<h3 align="center">Aspiring Software Engineer | Java • Backend • System Design</h3>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Dipanjanmon&label=Profile%20Views&color=0e75b6&style=flat)
-![GitHub Followers](https://img.shields.io/github/followers/Dipanjanmon?label=Followers&style=flat)
-![GitHub Stars](https://img.shields.io/github/stars/Dipanjanmon?label=Stars&style=flat)
-
----
-
-## 🧠 Professional Summary (Recruiter-Optimized)
-
-Highly motivated **Computer Science undergraduate** with strong foundations in **Java, backend development, data structures, and system design**.  
-Focused on building **scalable software systems, AI-powered tools, and real-world products**.
-
-🔹 Actively seeking **Software Development Internships / Entry-Level Roles**  
-🔹 Interested in **Product Engineering, Backend Systems, and Startups**  
-🔹 Strong problem-solving & project-driven mindset  
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Dipanjanmon&label=Profile%20Views&color=0e75b6&style=flat" />
+  <img src="https://img.shields.io/github/followers/Dipanjanmon?label=Followers&style=flat" />
+  <img src="https://img.shields.io/github/stars/Dipanjanmon?label=Stars&style=flat" />
+</p>
 
 ---
 
-## 🏷️ Tech Stack (Badges)
+## 👨‍💻 Professional Summary
 
-### 👨‍💻 Languages & Core
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+Computer Science undergraduate with strong foundations in **Java, backend engineering, data structures, and system design**.  
+Focused on building **scalable, maintainable, and production-ready systems**.
+
+- 🎯 Target Roles: **Software Engineer Intern / SDE-1**
+- 🏢 Interest: **Google • Amazon • Microsoft • Product-based startups**
+- 🧠 Strength: Problem solving, backend architecture, clean code
+
+---
+
+## 🛠️ Tech Stack
+
+### 🔹 Programming Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=mysql&logoColor=white)
 
-### ⚙️ Backend & Frameworks
+### 🔹 Backend & Frameworks
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Java Servlets](https://img.shields.io/badge/Java%20Servlets-007396?style=for-the-badge)
 ![REST API](https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge)
 
-### 🧰 Tools & Platforms
+### 🔹 Tools & Platforms
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge)
@@ -38,83 +40,72 @@ Focused on building **scalable software systems, AI-powered tools, and real-worl
 
 ---
 
-## 🚀 Flagship Projects (Impact-Driven)
+## 🚀 Key Projects
 
-### 🔹 SmartCodeMentor (AI × Java)
-**AI-powered code reviewer & mentor**
-- Automated code feedback & improvement suggestions
-- Interview-focused Java analysis
-- Designed for scalability & extensibility
+### 🔹 SmartCodeMentor
+**AI-powered code review & mentoring system**
+- Automated feedback on Java code quality
+- Interview-focused recommendations
+- Designed with scalability in mind
 
 ### 🔹 Attendance Tracker System
-**College attendance analytics platform**
-- Roll-number based secure access
+**College analytics platform**
+- Secure roll-number based access
 - Semester-wise attendance insights
-- Planned Web Dashboard + Telegram Bot
+- Planned Web UI + Telegram bot
 
 ### 🔹 SwiftSeek
-**Secure & optimized search platform**
-- Backend-centric architecture
-- Focus on performance & authentication
-
-👉 *Explore repositories below for full implementations*
+**Secure backend search platform**
+- Performance-optimized architecture
+- Authentication & access control
+- Backend-first system design
 
 ---
 
-## 🧩 Computer Science Strengths
+## 🧩 Core Computer Science Skills
 
 - Data Structures & Algorithms (Java)
-- Object-Oriented Programming (OOP)
+- Object-Oriented Design (OOP)
 - Backend Architecture
 - RESTful API Design
-- Basics of System Design
+- Basic System Design
 - Clean Code & Best Practices
 
 ---
 
-## 📊 Competitive Programming & Coding Stats
+## 📊 Competitive Programming
 
-### 🧠 Problem Solving Platforms
 - **LeetCode:** https://leetcode.com/USERNAME  
 - **GeeksforGeeks:** https://auth.geeksforgeeks.org/user/USERNAME  
 - **CodeChef:** https://www.codechef.com/users/USERNAME  
 
-> *(Replace USERNAME with your actual handles)*
+---
+
+## 📈 GitHub Statistics (Dark Theme)
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Dipanjanmon&show_icons=true&theme=github_dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dipanjanmon&layout=compact&theme=github_dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Dipanjanmon&theme=github-dark-blue&hide_border=true" />
+</p>
 
 ---
 
-## 📈 GitHub Analytics
+## 🤝 Open To Opportunities
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dipanjanmon&show_icons=true&theme=default&hide_border=true)
+- 💼 Software Engineer Intern / SDE-1
+- 🚀 Product-based companies & startups
+- 🧠 Open-source collaboration
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dipanjanmon&layout=compact&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=Dipanjanmon)
-
----
-
-## 🏗️ Startup-Founder Mindset
-
-- 🧠 Problem-first thinking
-- 🚀 Build → Validate → Scale
-- 📦 Product-oriented engineering
-- 🌍 Interested in **AI systems, SaaS, and developer tools**
-
-Long-term vision: **Build globally impactful tech products**
+📫 **GitHub:** https://github.com/Dipanjanmon  
+📌 **LinkedIn:** *(Add when ready)*
 
 ---
 
-## 🤝 Open To
-
-- 💼 Software Development Internships
-- 🚀 Startup Engineering Roles
-- 🧠 Open-source Contributions
-- 🤝 High-impact Collaborations
-
-📫 **Connect with me:**  
-- GitHub: https://github.com/Dipanjanmon  
-- LinkedIn: *(Add when ready)*
-
----
-
-⭐ *If my work interests you, consider starring repositories or reaching out!*
+⭐ If you find my work interesting, feel free to star repositories or connect.
